@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Tip Calculator</h1>
+    <p class="sub">Work out the tip and split the bill.</p>
+    <label for="bill">Bill amount ($)</label>
+    <input id="bill" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00">
+    <label>Tip percentage</label>
+    <div class="pcts" id="pcts"></div>
+    <label for="custom">Or custom tip (%)</label>
+    <input id="custom" type="number" min="0" step="1" inputmode="decimal" placeholder="e.g. 12">
+    <label for="people">Number of people</label>
+    <input id="people" type="number" min="1" step="1" value="1" inputmode="numeric">
+    <div class="chk">
+      <input type="checkbox" id="round">
+      <label for="round">Round total up to the nearest dollar</label>
+    </div>
+    <div class="err" id="err"></div>
+  </div>
+  <div class="card">
+    <h2>Result</h2>
+    <div class="row"><span>Tip</span><span id="oTip">$0.00</span></div>
+    <div class="row"><span>Total</span><span id="oTotal">$0.00</span></div>
+    <div class="row big"><span>Per person</span><span id="oEach">$0.00</span></div>
+  </div>
+</main>
+<script src="js/calculator.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
