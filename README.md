@@ -2,17 +2,18 @@
 
 Work out the tip and split the bill.
 
-Live app:
+Live app: https://sajani55.github.io/Tips-Calculator-/
 
-Tip Calculator screenshot
-![alt text](image.png)
-![alt text](image-1.png)
+## Application Screenshots
 
+![Tip Calculator Interface](image.png)
+
+![Tip Calculator Results](image-1.png)
 
 ## Project Overview
-This is a simple web app called the Tip Calculator that figures out how much to tip at restaurants, shows the total bill, and divides the money evenly among multiple individuals.
+This simple web app, the Tip Calculator, calculates how much to tip at restaurants, shows the total bill, and divides the amount evenly among multiple people.
 
-The application was created as a standalone project for CMPS 510: Principles and Concepts of Software Engineering.
+I created the application as a standalone project for CMPS 510: Principles and Concepts of Software Engineering.
 
 ## Features
 - Enter the restaurant bill amount.
@@ -32,21 +33,21 @@ The application was created as a standalone project for CMPS 510: Principles and
 - GitHub Pages – Application deployment.
 
 ## Project Structure
+
 - `index.html` – Main webpage.
-- `css/style.css` – Styling.
-- `js/app.js` – User interface interactions.
-- `js/calculator.js` – Calculation logic.
+- `style.css` – Application styling.
+- `app.js` – User interface interactions.
+- `calculator.js` – Calculation logic.
 - `tests/calculator.test.js` – Automated tests.
 - `package.json` – Test configuration.
+- `README.md` – Project documentation.
 
 ## Testing
-The application was tested using three example bills and additional automated tests.
+All nine automated tests passed successfully, including tests for normal calculations, rounding, zero values, and invalid inputs.
 
 Run the tests using:
 
 `npm test`
-
-The current test suite contains nine tests.
 
 ## Example Calculations
 
@@ -56,8 +57,23 @@ The current test suite contains nine tests.
 | $82.40 | 20% | 4 | No | $16.48 | $98.88 | $24.72 |
 | $45.00 | 18% | 3 | Yes | $8.10 | $54.00 | $18.00 |
 
-## Tools & Techlogies
+
+## Testing Evidence
+
+### Test 1
+![Test 1](qa1.png)
+
+### Test 2
+![Test 2](qa2.png)
+
+### Test 3
+![Test 3](qa3.png)
+
+## Tools and AI Assistance
 - HTML, CSS, and JavaScript: Used to develop the application.
 - Node.js: Used to run automated tests.
 - GitHub and GitHub Pages: Used for source code management and deployment.
+- Grammarly: Used to check grammar, improve sentence
+  structure, and paraphrase project documentation.
+- ChatGPT: Used to better understand the assignment  requirements, clarify software engineering concepts, and assist with project documentation and report writing.
 
