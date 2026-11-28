@@ -69,11 +69,7 @@ Run the tests using:
 ### Test 3
 ![Test 3](qa3.png)
 
-## Tools and AI Assistance
-- HTML, CSS, and JavaScript: Used to develop the application.
-- Node.js: Used to run automated tests.
-- GitHub and GitHub Pages: Used for source code management and deployment.
-- Grammarly: Used to check grammar, improve sentence
-  structure, and paraphrase project documentation.
+## AI Assistance
+- Grammarly: Used to check grammar, improve sentence structure, and paraphrase project documentation.
 - ChatGPT: Used to better understand the assignment  requirements, clarify software engineering concepts, and assist with project documentation and report writing.
 
