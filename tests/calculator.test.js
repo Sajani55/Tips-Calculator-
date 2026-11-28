@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { calculate } = require("../js/calculator");
+const { calculate } = require("../calculator");
+
 
 test("Bill 1: $50.00, 15%, 2 people", () => {
   assert.deepEqual(calculate(50, 15, 2, false), { tip: 7.5, total: 57.5, perPerson: 28.75 });
