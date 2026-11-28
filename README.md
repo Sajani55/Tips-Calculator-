@@ -43,7 +43,7 @@ I created the application as a standalone project for CMPS 510: Principles and C
 - `README.md` – Project documentation.
 
 ## Testing
-All nine automated tests passed successfully, including tests for normal calculations, rounding, zero values, and invalid inputs.
+All  automated tests passed successfully, including tests for normal calculations, rounding, zero values, and invalid inputs.
 
 Run the tests using:
 
