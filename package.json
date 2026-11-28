@@ -1,0 +1,7 @@
+{
+  "name": "tip-calculator",
+  "version": "1.0.0",
+  "description": "Work out the tip and split the bill.",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
