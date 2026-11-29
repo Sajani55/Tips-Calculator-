@@ -1,8 +1,11 @@
+
 # Tip Calculator
 
-Work out the tip and split the bill.
+A simple web application that calculates restaurant tips, displays the total bill, and splits the payment equally among multiple people.
 
-Live app: https://sajani55.github.io/Tips-Calculator-/
+Developed as an individual project for CMPS 510: Principles and Concepts of Software Engineering.
+
+**Live App:** https://sajani55.github.io/Tips-Calculator-/
 
 ## Application Screenshots
 
@@ -10,46 +13,56 @@ Live app: https://sajani55.github.io/Tips-Calculator-/
 
 ![Tip Calculator Results](image-1.png)
 
-## Project Overview
-This simple web app, the Tip Calculator, calculates how much to tip at restaurants, shows the total bill, and divides the amount evenly among multiple people.
-
-I created the application as a standalone project for CMPS 510: Principles and Concepts of Software Engineering.
-
 ## Features
+
 - Enter the restaurant bill amount.
-- Select a tip percentage (10%, 15%, 18%, 20%, or custom).
-- Calculate and display the tip amount.
-- Display the total bill.
-- Split the total between multiple people.
+- Select a predefined or custom tip percentage.
+- Calculate and display the tip and total bill.
+- Split the bill between multiple people.
 - Optionally round up the total to the nearest dollar.
-- Validate user inputs and display error messages.
+- Validate invalid user inputs.
 
 ## Technologies Used
-- HTML – Webpage structure.
-- CSS – Application styling.
-- JavaScript – Calculation and user interactions.
-- Node.js – Automated testing.
-- GitHub – Source code management.
-- GitHub Pages – Application deployment.
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- npm
+- GitHub
+- GitHub Pages
 
 ## Project Structure
 
 - `index.html` – Main webpage.
 - `style.css` – Application styling.
-- `app.js` – User interface interactions.
+- `app.js` – User interactions.
 - `calculator.js` – Calculation logic.
 - `tests/calculator.test.js` – Automated tests.
-- `package.json` – Test configuration.
+- `package.json` – npm test configuration.
 - `README.md` – Project documentation.
 
-## Testing
-All  automated tests passed successfully, including tests for normal calculations, rounding, zero values, and invalid inputs.
+## Automated Testing
 
-Run the tests using:
+Automated testing was performed using Node.js and npm to verify the calculation logic, rounding feature, zero values, and invalid inputs.
 
-`npm test`
+To run the tests, open the terminal in the project directory and execute:
 
-## Example Calculations
+```bash
+npm test
+```
+
+### Test Results
+
+- Total tests: 9
+- Passed: 9
+- Failed: 0
+
+![Automated Testing Results](111.png)
+
+## Manual Testing
+
+The application was tested using three example bills.
 
 | Bill | Tip % | People | Round up | Tip | Total | Each |
 |---|---|---|---|---|---|---|
@@ -57,19 +70,21 @@ Run the tests using:
 | $82.40 | 20% | 4 | No | $16.48 | $98.88 | $24.72 |
 | $45.00 | 18% | 3 | Yes | $8.10 | $54.00 | $18.00 |
 
+### Testing Screenshots
 
-## Testing Evidence
+**Test 1 – Standard Calculation**
 
-### Test 1
 ![Test 1](qa1.png)
 
-### Test 2
+**Test 2 – Bill Splitting**
+
 ![Test 2](qa2.png)
 
-### Test 3
+**Test 3 – Rounding Feature**
+
 ![Test 3](qa3.png)
 
 ## AI Assistance
-- Grammarly: Used to check grammar, improve sentence structure, and paraphrase project documentation.
-- ChatGPT: Used to better understand the assignment  requirements, clarify software engineering concepts, and assist with project documentation and report writing.
 
+- **ChatGPT:** Used to understand the assignment requirements, clarify software engineering concepts, assist with coding, debugging, automated testing, and project documentation.
+- **Grammarly:** Used to check grammar, improve sentence structure, and paraphrase project documentation.
