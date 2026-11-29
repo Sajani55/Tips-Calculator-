@@ -3,7 +3,6 @@
 
 A simple web application that calculates restaurant tips, displays the total bill, and splits the payment equally among multiple people.
 
-Developed as an individual project for CMPS 510: Principles and Concepts of Software Engineering.
 
 **Live App:** https://sajani55.github.io/Tips-Calculator-/
 
